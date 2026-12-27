@@ -1,0 +1,6 @@
+{
+  "name": "Husky Về Nhà",
+  "description": "Trò chơi pixel cổ điển vui nhộn: nhập vai chú chó Husky đi lạc vượt qua 4 chặng đường đầy thử thách để trở về nhà ấm áp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
